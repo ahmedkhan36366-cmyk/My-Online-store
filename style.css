@@ -176,7 +176,7 @@ main{
      right: 20px;
      z-index: 99;
     font-size: medium;
-     color:  navy;
+     color:  rgb(130, 130, 247);
      margin-bottom: 120px;
      border-radius: 25px;
      padding: 5px;
@@ -444,5 +444,200 @@ text-align: center;
     }
 }
 
+@media (max-width: 768px) {
+    * {
+        box-sizing: border-box;
+    }
 
+    body {
+        overflow-x: hidden;
+    }
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 2px 8px;
+        padding: 8px 10px;
+    }
+
+    .brand {
+        width: 100%;
+        font-size: 28px;
+    }
+
+    .navbar a {
+        margin: 4px 8px;
+        padding: 8px 6px;
+        font-size: 15px;
+    }
+
+    .notification {
+        margin: 0 8px;
+    }
+
+    main {
+        width: calc(100% - 24px);
+    }
+
+    .card,
+    .card2,
+    .card3,
+    #card,
+    #card2,
+    #card3 {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        padding: 14px;
+        border-width: 6px;
+    }
+
+    .badge {
+        top: -20px;
+        left: auto;
+        right: 12px;
+    }
+
+    .badge img,
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .add {
+        max-width: 100%;
+        padding: 10px 20px;
+    }
+
+    form,
+    .contact-form {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    input,
+    #msg,
+    .contact-form textarea {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #btn {
+        display: block;
+        width: 100%;
+        max-width: 220px;
+        margin: 16px auto 0;
+    }
+
+    .contact-card {
+        width: 100%;
+        max-width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .contact-details,
+    .contact-form-card {
+        width: 100%;
+        margin: 0;
+    }
+
+    .contact-details p {
+        margin-left: 0;
+    }
+
+    .contact-form {
+        margin-left: 0;
+    }
+
+    .chatbox,
+    #chatbox,
+    .contact-main + .chatbox {
+        right: 12px;
+        bottom: 12px;
+        max-width: calc(100% - 24px);
+        margin: 0;
+        font-size: 13px;
+    }
+
+    footer,
+    #footer {
+        padding: 14px 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    main,
+    .contact-main {
+        width: calc(100% - 20px);
+    }
+
+    h1 {
+        font-size: 24px;
+        margin: 12px 0;
+    }
+
+    .navbar a {
+        margin: 2px 5px;
+        font-size: 14px;
+    }
+
+    .card,
+    .card2,
+    .card3,
+    #card,
+    #card2,
+    #card3 {
+        padding: 12px;
+        margin: 10px auto;
+    }
+
+    .contact-details,
+    .contact-form-card {
+        padding: 14px 10px;
+    }
+
+    .chatbox,
+    #chatbox,
+    .contact-main + .chatbox {
+        right: 8px;
+        bottom: 8px;
+        font-size: 12px;
+    }
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+footer,
+#footer {
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    .chatbox,
+    #chatbox,
+    .contact-main + .chatbox {
+        position: static;
+        align-self: flex-end;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        width: max-content;
+        max-width: calc(100% - 24px);
+        margin: 12px 12px 16px;
+        white-space: nowrap;
+    }
+}
 
